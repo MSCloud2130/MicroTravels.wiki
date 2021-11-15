@@ -1,6 +1,6 @@
 ## Diagrama de clases
 
-![](Diseño/Class%20Diagram.png)
+![](https://github.com/MSCloud2130/MicroTravels/Diseño/Class%20Diagram.png)
 
 ## Diagrama de componentes
 
