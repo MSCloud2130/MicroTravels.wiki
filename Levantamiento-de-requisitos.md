@@ -2,4 +2,4 @@ El levantamiento de requisitos se hizo en base al enunciado provisto por los pro
 
 ## Diagrama de casos de uso
 
-![](Diseño/Use%20Case%20Diagram.png)
+![](https://github.com/MSCloud2130/MicroTravels/blob/main/Dise%C3%B1o/Use%20Case%20Diagram.png)
